@@ -198,7 +198,7 @@ No additional configuration is required. The plugin works out of the box after i
 
 ## Support
 
--   Report issues: [Issue Tracker](https://lab.ssafy.com/adjl1346/mattermost-plugin-schedule-message-gui/issues)
+-   Report issues: [Issue Tracker](https://github.com/HEO-hyunjun/mattermost-plugin-schedule-message-gui/issues)
 -   Original project: [mattermost-plugin-poor-mans-scheduled-messages](https://github.com/apartmentlines/mattermost-plugin-poor-mans-scheduled-messages)
 
 ## License
